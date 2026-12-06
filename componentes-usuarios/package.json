@@ -1,0 +1,7 @@
+{
+    "name": "componentes-usuarios",
+    "version": "1.0.0",
+    "description": "Componentes de React para cargar y mostrar el listado de usuarios",
+    "type": "module",
+    "main": "index.js"
+}
